@@ -1,14 +1,16 @@
 class Solution:
-    def pum_prog():
-        x,y = map(int,input().split())
-        for i in range(1,y+1):
-            if(i%x==0):
-                print(i)
-            else:
-                print(f"{i}",end=" ")
+    def show_numbers():
+        show = int(input())
+        while show > 0:
+            for i in range(1,show+1):
+                if(i==show):
+                    print(i)
+                else:
+                    print(f"{i}",end=" ")
+            show = int(input())
 
 if __name__ == "__main__":
     try:
-        Solution.pum_prog()
+        Solution.show_numbers()
     except ValueError:
         pass
